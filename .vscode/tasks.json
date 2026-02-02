@@ -1,0 +1,82 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cppbuild",
+			"label": "C/C++: xtensa-esp32s3-elf-gcc.exe build active file",
+			"command": "C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe",
+				"-mlongcalls",
+				""
+			],
+			"options": {
+				"cwd": "C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp-elf/bin"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build",
+			"detail": "compiler: C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe"
+		},
+		{
+			"label": "OpenOCD (esp32s3-builtin)",
+			"type": "shell",
+			"command": "C:/Users/SellIT/.platformio/packages/tool-openocd-esp32/bin/openocd.exe",
+			"args": [
+				"-f",
+				"board/esp32s3-builtin.cfg"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"type": "cppbuild",
+			"label": "C/C++: xtensa-esp32s3-elf-gcc.exe build active file",
+			"command": "C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp32s3/bin/xtensa-esp32s3-elf-gcc.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe",
+				"-mlongcalls",
+				""
+			],
+			"options": {
+				"cwd": "C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp32s3/bin"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build",
+			"detail": "compiler: C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp32s3/bin/xtensa-esp32s3-elf-gcc.exe"
+		},
+		{
+			"type": "cppbuild",
+			"label": "C/C++: xtensa-esp32s3-elf-gcc.exe build active file",
+			"command": "C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp32s3/bin/xtensa-esp32s3-elf-gcc.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe",
+				"-mlongcalls",
+				""
+			],
+			"options": {
+				"cwd": "C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp32s3/bin"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build",
+			"detail": "compiler: C:/Users/SellIT/.platformio/packages/toolchain-xtensa-esp32s3/bin/xtensa-esp32s3-elf-gcc.exe"
+		}
+	]
+}
