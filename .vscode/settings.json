@@ -1,3 +1,3 @@
 {
-    "platformio-ide.core": "C:/Users/SellIT/.platformio/penv/Scripts/platformio.exe"
+    "platformio-ide.core": "${env:USERPROFILE}/.platformio/penv/Scripts/platformio.exe"
 }
